@@ -514,6 +514,9 @@ const translations = {
         "frutosCascara-tab3": "Frutos de cáscara",
         "pinaColada-tab3": "Piña colada",
         "smoothies-tab2": "Smoothies",
+        "creditos-h2-legal": "Créditos",
+        "creditos-p-legal": "Los iconos de alérgenos utilizados en este sitio web proceden del recurso “Allergen Icons Pack”, creado por Guillaume Hamburger (Dn'D) y publicado en Figma Community.",
+        "link-p-legal": 'Recurso original: <a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/community/file/984131502697701478/allergen-icons-pack">https://www.figma.com/community/file/984131502697701478/allergen-icons-pack</a>',
     },
 
     en: {
@@ -650,7 +653,10 @@ const translations = {
         "gluten-tab3": "Gluten",
         "frutosCascara-tab3": "Tree nuts",
         "pinaColada-tab3": "Piña Colada",
-        "smoothies-tab2": "Smoothies"
+        "smoothies-tab2": "Smoothies",
+        "creditos-h2-legal": "Credits",
+        "creditos-p-legal": "The allergen icons used on this website are from the “Allergen Icons Pack” resource created by Guillaume Hamburger (Dn'D) and published on Figma Community.",
+        "link-p-legal": 'Original resource: <a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/community/file/984131502697701478/allergen-icons-pack">https://www.figma.com/community/file/984131502697701478/allergen-icons-pack</a>',
     },
 
     gl: {
@@ -786,7 +792,10 @@ const translations = {
         "gluten-tab3": "Glute",
         "frutosCascara-tab3": "Froitos de casca",
         "pinaColada-tab3": "Piña Colada",
-        "smoothies-tab2": "Smoothies"
+        "smoothies-tab2": "Smoothies",
+        "creditos-h2-legal": "Créditos",
+        "creditos-p-legal": "Os iconos de alérxenos utilizados neste sitio web proceden do recurso “Allergen Icons Pack”, creado por Guillaume Hamburger (Dn'D) e publicado en Figma Community.",
+        "link-p-legal": 'Recurso orixinal: <a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/community/file/984131502697701478/allergen-icons-pack">https://www.figma.com/community/file/984131502697701478/allergen-icons-pack</a>',
     }
 };
 
