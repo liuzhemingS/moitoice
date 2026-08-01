@@ -795,7 +795,7 @@ div.img-abtUs-sec img{
 }
 
 .legal-main{
-    max-width: 1200px;
+    width: min(1200px, 100%);
     margin: 5rem auto 0 auto;
     padding: 3rem 1.5rem 4rem;
     box-sizing: border-box;
@@ -836,7 +836,10 @@ div.img-abtUs-sec img{
     color: var(--text-lg-color);
     margin: 0;
 }
-
+.legal-sec p a{
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
 /* scroll reveal — genérico, reutilizable en cualquier sección */
 [data-reveal-item]{
     opacity: 0; transform: translateY(28px);
